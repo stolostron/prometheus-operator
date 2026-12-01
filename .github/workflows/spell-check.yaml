@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6.0.3
       - name: Run cSpell
-        uses: streetsidesoftware/cspell-action@de2a73e963e7443969755b648a1008f77033c5b2 # v8.4.0
+        uses: streetsidesoftware/cspell-action@6775881c37fa4d293f36b318316d59d03c839b39 # v9.3.0
         with:
           incremental_files_only: false
           files:  "**/*.{md,yaml,yml}"
