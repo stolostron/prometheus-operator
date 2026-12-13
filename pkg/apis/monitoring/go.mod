@@ -1,12 +1,12 @@
 module github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring
 
-go 1.25.0
+go 1.26
 
 require (
 	k8s.io/api v0.34.3
 	k8s.io/apiextensions-apiserver v0.34.3
 	k8s.io/apimachinery v0.34.3
-	k8s.io/utils v0.0.0-20251002143259-bc988d571ff4
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
 	sigs.k8s.io/controller-runtime v0.22.3
 )
 
