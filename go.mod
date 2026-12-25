@@ -21,7 +21,7 @@ require (
 	github.com/prometheus-community/prom-label-proxy v0.13.0
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.89.0
 	github.com/prometheus-operator/prometheus-operator/pkg/client v0.89.0
-	github.com/prometheus/alertmanager v0.32.0
+	github.com/prometheus/alertmanager v0.35.1
 	github.com/prometheus/client_golang v1.23.2
 	github.com/prometheus/common v0.67.5
 	github.com/prometheus/exporter-toolkit v0.15.1
