@@ -9,7 +9,7 @@ require (
 	github.com/golangci/golangci-lint v1.56.2
 	github.com/google/go-jsonnet v0.20.0
 	github.com/jsonnet-bundler/jsonnet-bundler v0.5.1
-	github.com/yeya24/promlinter v0.2.0
+	github.com/yeya24/promlinter v0.3.0
 	k8s.io/code-generator v0.28.3
 	sigs.k8s.io/controller-tools v0.13.0
 )
