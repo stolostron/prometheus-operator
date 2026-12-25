@@ -1,6 +1,6 @@
 module github.com/prometheus-operator/prometheus-operator/tooling
 
-go 1.25.0
+go 1.27.0
 
 require (
 	github.com/ahmetb/gen-crd-api-reference-docs v0.3.1-0.20241111191808-71fefeed8910
@@ -8,7 +8,7 @@ require (
 	github.com/bwplotka/mdox v0.9.1-0.20220713080221-769034ad8cfe
 	github.com/golangci/golangci-lint/v2 v2.3.0
 	github.com/google/go-jsonnet v0.21.0
-	github.com/jsonnet-bundler/jsonnet-bundler v0.6.0
+	github.com/jsonnet-bundler/jsonnet-bundler v0.6.1
 	github.com/yeya24/promlinter v0.3.0
 	k8s.io/code-generator v0.33.3
 	sigs.k8s.io/controller-tools v0.18.0
