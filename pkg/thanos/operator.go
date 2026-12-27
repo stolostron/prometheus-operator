@@ -23,7 +23,7 @@ import (
 	"time"
 
 	"github.com/blang/semver/v4"
-	"github.com/mitchellh/hashstructure"
+	"github.com/mitchellh/hashstructure/v2"
 	"github.com/prometheus/client_golang/prometheus"
 	"gopkg.in/yaml.v2"
 	appsv1 "k8s.io/api/apps/v1"
