@@ -28,7 +28,7 @@ require (
 	github.com/prometheus/prometheus v0.53.0
 	github.com/stretchr/testify v1.9.0
 	github.com/thanos-io/thanos v0.35.1
-	go.uber.org/automaxprocs v1.5.3
+	go.uber.org/automaxprocs v1.6.0
 	golang.org/x/exp v0.0.0-20240613232115-7f521ea00fb8
 	golang.org/x/net v0.56.0
 	golang.org/x/sync v0.21.0
