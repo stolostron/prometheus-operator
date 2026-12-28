@@ -20,7 +20,7 @@ import (
 	"path"
 	"strings"
 
-	"gopkg.in/yaml.v2"
+	"gopkg.in/yaml.v3"
 	v1 "k8s.io/api/core/v1"
 	clientv1 "k8s.io/client-go/kubernetes/typed/core/v1"
 
